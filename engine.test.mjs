@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {demoData,generate,validate,required,eligible,monthDates,statusKey,assignJob,setStatus,repairDay} from '../dist/engine.mjs';
+import {demoData,generate,validate,required,eligible,monthDates,statusKey,assignJob,setStatus,repairDay} from './engine.mjs';
 const M='2027-01';
 test('demo meets the required team and primary-brand distributions',()=>{
  const d=demoData();
