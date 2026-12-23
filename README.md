@@ -4,7 +4,7 @@
 
 RosterFlow assists operations managers with monthly, multi-brand staffing plans. It generates a draft, independently validates resource availability and process coverage, and identifies explicit conflicts before publication.
 
-- Live demo: https://rosterflow-parth.chicsky32768.chatgpt.site
+- Live Demo: [Launch RosterFlow](https://ppanchal13.github.io/smart-roster-management/)
 - LinkedIn: https://www.linkedin.com/in/parth-panchal-914b3141a/
 - Demo data: 32 fictional employees, 25 brands, 4 pods, 50 processes.
 
