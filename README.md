@@ -13,13 +13,13 @@ RosterFlow assists operations managers with monthly, multi-brand staffing plans.
 No credentials, external APIs, npm packages or environment variables are required. Run with Python 3 and open http://localhost:8000:
 
 ```bash
-python3 -m http.server 8000 --directory dist
+python3 -m http.server 8000
 ```
 
 Run automated tests with Node.js 20+:
 
 ```bash
-node --test tests/*.test.mjs
+node --test engine.test.mjs
 ```
 
 The deployed static demo persists an isolated editable workspace in browser localStorage. Do not enter real personnel information. Each reviewer gets the same starting dataset and can reset it. An organization-wide database and authenticated multi-user operation are not part of this deployed prototype.
@@ -88,11 +88,11 @@ Coverage = sum of capped valid staff per required process-day / sum of minimum s
 
 ## Project structure
 
-- `dist/index.html` — application entry point
-- `dist/style.css` — responsive operations dashboard
-- `dist/app.mjs` — UI, master-data editing and persistence
-- `dist/engine.mjs` — pure scheduling and validation functions, fictional sample data
-- `tests/engine.test.mjs` — automated checks for core constraints
+- `index.html` — Application entry point
+- `style.css` — Responsive operations dashboard
+- `app.mjs` — UI, master-data editing and persistence
+- `engine.mjs` — Scheduling engine, validation and sample data
+- `engine.test.mjs` — Automated tests for core scheduling constraints
 
 ## Assumptions and limitations
 
